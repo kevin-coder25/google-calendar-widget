@@ -1,0 +1,52 @@
+# Secrets and credentials: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keyring
+*credentials*.json
+*client_secret*.json
+*service[-_]account*.json
+*token*.json
+*.token
+token.pickle
+secrets/
+.netrc
+
+# Personal calendar data
+*.ics
+*.ical
+*.vcs
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal settings (only the default settings.ini is shared)
+config/google-calendar-widget/*
+!config/google-calendar-widget/settings.ini
+
+# Logs and dumps, which may contain account or event details
+*.log
+core
+core.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Packaged extension
+*.shell-extension.zip
+
+# Editors, tools and OS
+.vscode/
+.idea/
+.claude/
+*.swp
+*~
+*.bak
+.DS_Store
